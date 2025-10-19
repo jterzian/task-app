@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>App de Tarefas</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <h1>Lista de Tarefas</h1>
+
+    <input type="text" id="taskInput" placeholder="Digite uma tarefa">
+    <button id="addTaskBtn">Adicionar</button>
+
+    <ul id="taskList"></ul>
+
+    <div id="taskCounts">
+        <p>Tarefas pendentes: <span id="pendingCount">0</span></p>
+        <p>Tarefas concluídas: <span id="completedCount">0</span></p>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+</body>
+</html>
